@@ -1,0 +1,3 @@
+predictions_path: data/exports/predictions.jsonl
+output_path: reports/evaluation.json
+evidence_threshold: 0.5

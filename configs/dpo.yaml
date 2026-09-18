@@ -1,0 +1,14 @@
+model_name: distilgpt2
+dataset_path: data/processed/preferences.jsonl
+output_dir: artifacts/dpo
+beta: 0.1
+num_train_epochs: 1
+learning_rate: 5.0e-6
+seed: 42
+model_name: distilgpt2
+dataset_path: data/processed/preferences.jsonl
+output_dir: artifacts/dpo
+beta: 0.1
+num_train_epochs: 1
+learning_rate: 5.0e-6
+seed: 42

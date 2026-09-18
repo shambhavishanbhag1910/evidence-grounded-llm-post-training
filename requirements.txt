@@ -1,0 +1,3 @@
+.[dev]
+# Install training dependencies when a compatible PyTorch build is available:
+# pip install -e ".[ml]"

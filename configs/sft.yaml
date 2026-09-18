@@ -1,0 +1,14 @@
+model_name: distilgpt2
+dataset_path: data/processed/sft.jsonl
+output_dir: artifacts/sft
+num_train_epochs: 1
+learning_rate: 2.0e-5
+max_seq_length: 512
+seed: 42
+model_name: distilgpt2
+dataset_path: data/processed/sft.jsonl
+output_dir: artifacts/sft
+num_train_epochs: 1
+learning_rate: 2.0e-5
+max_seq_length: 512
+seed: 42
